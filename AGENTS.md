@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Orders, slips and the product file are reached only through server functions in `src/lib/*.functions.ts` using the admin client; the browser never queries those tables or buckets directly. Why: customers have no accounts, so the server is the only gate.
+- Every admin server function checks `has_role` on the server; the `/admin` page's own check only decides what to show. Why: the page guard is not a security boundary.
+- All interface text goes in the `en`/`si` dictionary in `src/lib/i18n.tsx`; product and bank values live in `src/lib/product.ts`. Why: one place to edit wording and business values.
+- Download rules (who may open the file, limits) live in `src/lib/order-rules.ts` and in the `consume_download` database function, with tests in `src/test/order-rules.test.ts`.
