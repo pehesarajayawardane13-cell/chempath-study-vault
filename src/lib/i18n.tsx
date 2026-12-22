@@ -13,7 +13,7 @@ const en = {
   langLabel: "Language",
 
   heroBadge: "Digital download",
-  heroTitle: "Your path to an A in A/L Chemistry",
+  heroTitle: "A brand new way to ace A/L Chemistry",
   heroSubtitle:
     "Pay by bank transfer, upload your slip, and get your file as soon as we confirm the payment.",
   step1: "Transfer the amount to our bank account",
@@ -174,7 +174,7 @@ const si: Record<TKey, string> = {
   langLabel: "භාෂාව",
 
   heroBadge: "ඩිජිටල් බාගැනීම",
-  heroTitle: "උසස් පෙළ රසායන විද්‍යාවට A සාමාර්ථයක් කරා ඔබේ මග",
+  heroTitle: "A/L Chemistry ගොඩදාගන්න අලුත්ම අත්දැකීමක්",
   heroSubtitle:
     "බැංකු මාරුවකින් ගෙවා, රිසිට්පත උඩුගත කරන්න. ගෙවීම තහවුරු කළ විගස ඔබේ ගොනුව ලබාගන්න.",
   step1: "අපගේ බැංකු ගිණුමට මුදල මාරු කරන්න",

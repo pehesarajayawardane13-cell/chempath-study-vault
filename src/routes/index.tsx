@@ -9,9 +9,9 @@ import { Button } from "@/components/ui/button";
 import { useI18n } from "@/lib/i18n";
 import { PRODUCT, formatPrice } from "@/lib/product";
 
-const TITLE = "ChemPath A/L — A/L Chemistry Notes (PDF download)";
+const TITLE = "ChemPath A/L — A/L Chemistry app with 2000+ conversions";
 const DESCRIPTION =
-  "Buy the ChemPath A/L Chemistry notes by bank transfer. Upload your payment slip and download the file after approval.";
+  "ChemPath A/L helps you learn A/L Chemistry visually: 2000+ conversions, game-style practice and animations. Pay by bank transfer and download after approval.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -90,6 +90,23 @@ function StorePage() {
           <p className="mt-3 text-sm text-muted-foreground sm:text-base">
             {PRODUCT.description[lang]}
           </p>
+
+          <ul className="mt-5 space-y-3">
+            {PRODUCT.features.map((f) => (
+              <li key={f.en.title} className="grid grid-cols-[auto_minmax(0,1fr)] gap-3">
+                <span
+                  aria-hidden
+                  className="flex size-9 items-center justify-center rounded-xl bg-secondary text-lg"
+                >
+                  {f.emoji}
+                </span>
+                <div>
+                  <p className="text-sm font-semibold">{f[lang].title}</p>
+                  <p className="text-sm text-muted-foreground">{f[lang].text}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
 
           <div className="mt-6 flex items-end justify-between gap-4 rounded-2xl border border-border bg-background/60 p-4">
             <div>
